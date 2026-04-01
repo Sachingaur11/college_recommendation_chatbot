@@ -49,3 +49,53 @@ college_id,college_name,location,state,city,type,streams,min_10th_percent,min_12
 48,Lovely Professional University,Phagwara,Punjab,Phagwara,Private,Engineering;MBA;Law,55,60,0,LPUNEST;JEE Mains,100000,300000,0,Yes,Yes,72,4,TCS;HCL;Wipro;Cognizant,55,NAAC A+,25000,Regular,Multiple Disciplines,Largest private university in India
 49,Chandigarh University,Chandigarh,Punjab,Chandigarh,Private,Engineering;MBA;Law,60,65,0,CUCET;JEE Mains,120000,280000,0,Yes,Yes,75,5,Infosys;Wipro;Capgemini,22,NAAC A+,20000,Regular,Multiple Disciplines,Rapidly growing private university
 50,O.P. Jindal Global University,Sonipat,Haryana,Sonipat,Private,Law;Management;Liberal Arts,65,70,0,JGU Entrance,500000,1200000,0,Yes,Yes,90,12,Law Firms;MNCs;Think Tanks,5,NAAC A+,1000,Regular,Law;International Affairs;Business,Premier liberal arts university
+51,Galgotias University,Greater Noida,Uttar Pradesh,Greater Noida,Private,Engineering;MBA;BCA,55,60,0,None,100000,250000,800000,Yes,Yes,75,5,TCS;Wipro;Infosys,NA,NAAC A,8000,Regular,CS;AI;MBA,Private university with direct admission
+52,Sharda University,Greater Noida,Uttar Pradesh,Greater Noida,Private,Engineering;MBA;Medical,55,60,0,None,120000,300000,800000,Yes,Yes,78,6,TCS;Accenture;HCL,NA,NAAC A+,9000,Regular,Engineering;MBA,Popular private university in NCR
+53,Bennett University,Greater Noida,Uttar Pradesh,Greater Noida,Private,Engineering;Media;MBA,60,65,0,None,200000,400000,0,Yes,Yes,80,7,Google;Times Group,NA,NAAC A,3000,Regular,AI;Media,Times Group backed university
+54,NIET Noida,Greater Noida,Uttar Pradesh,Greater Noida,Private,Engineering;MBA,55,60,0,None,90000,200000,800000,Yes,Yes,70,4,TCS;Infosys;HCL,NA,NAAC A,5000,Regular,CS;Mechanical,Known engineering college in Noida
+55,ABES Engineering College,Ghaziabad,Uttar Pradesh,Ghaziabad,Private,Engineering,55,60,0,None,80000,180000,800000,Yes,Yes,72,4,TCS;Wipro,NA,NAAC A,4000,Regular,CS;IT,Good placement support
+56,KIET Group of Institutions,Ghaziabad,Uttar Pradesh,Ghaziabad,Private,Engineering;MBA,55,60,0,None,90000,180000,800000,Yes,Yes,75,5,TCS;Capgemini,NA,NAAC A+,4500,Regular,Engineering;MBA,Reputed AKTU college
+57,IMS Engineering College,Ghaziabad,Uttar Pradesh,Ghaziabad,Private,Engineering,50,55,0,None,70000,150000,800000,Yes,Yes,68,4,Infosys;Wipro,NA,NAAC A,3000,Regular,CS;IT,Affordable option
+58,GL Bajaj Institute,Greater Noida,Uttar Pradesh,Greater Noida,Private,Engineering,55,60,0,None,100000,200000,800000,Yes,Yes,78,6,TCS;HCL;Capgemini,NA,NAAC A+,6000,Regular,CS;AI,Top AKTU private college
+59,Accurate Institute,Greater Noida,Uttar Pradesh,Greater Noida,Private,Engineering;MBA,50,55,0,None,80000,160000,800000,Yes,Yes,65,4,Infosys;Wipro,NA,NAAC B,3000,Regular,MBA;Engineering,Budget-friendly college
+60,Amity School of Engineering,Noida,Uttar Pradesh,Noida,Private,Engineering,60,65,0,None,200000,350000,0,Yes,Yes,80,7,TCS;Accenture,NA,NAAC A,5000,Regular,CS;AI,Part of Amity ecosystem
+61,KR Mangalam University,Gurgaon,Haryana,Gurgaon,Private,Engineering;MBA;Law,55,60,0,None,120000,250000,800000,Yes,Yes,70,5,TCS;Wipro,NA,NAAC A,3000,Regular,Law;MBA,Emerging university
+62,GD Goenka University,Gurgaon,Haryana,Gurgaon,Private,Engineering;MBA,55,60,0,None,150000,300000,0,Yes,Yes,75,6,Accenture;HCL,NA,NAAC A,4000,Regular,Engineering;Management,Known private university
+63,Ansal University,Gurgaon,Haryana,Gurgaon,Private,Engineering;Architecture,50,55,0,None,100000,250000,800000,Yes,Yes,65,4,Local companies,NA,NAAC B+,2000,Regular,Architecture;Design,Small but niche college
+64,Apeejay Stya University,Gurgaon,Haryana,Gurgaon,Private,Engineering;Management,55,60,0,None,120000,280000,0,Yes,Yes,70,5,TCS;Wipro,NA,NAAC A,2500,Regular,MBA;Engineering,Industry-oriented programs
+65,Manav Rachna University,Faridabad,Haryana,Faridabad,Private,Engineering;MBA,55,60,0,None,150000,300000,0,Yes,Yes,78,6,TCS;Infosys,NA,NAAC A,5000,Regular,Engineering;MBA,Popular in Faridabad
+66,Lingayas Vidyapeeth,Faridabad,Haryana,Faridabad,Private,Engineering,50,55,0,None,80000,180000,800000,Yes,Yes,65,4,Wipro;HCL,NA,NAAC B+,4000,Regular,CS;Mechanical,Affordable option
+67,Christ University,Bangalore,Karnataka,Bangalore,Private,BBA;BCA;MBA,60,65,0,None,150000,300000,0,Yes,Yes,85,7,Deloitte;EY,NA,NAAC A+,8000,Regular,Business;IT,Top private university
+68,Jain University,Bangalore,Karnataka,Bangalore,Private,Engineering;MBA,55,60,0,None,150000,300000,0,Yes,Yes,80,6,TCS;Accenture,NA,NAAC A+,7000,Regular,CS;Management,Popular in Bangalore
+69,Reva University,Bangalore,Karnataka,Bangalore,Private,Engineering;MBA,55,60,0,None,120000,250000,800000,Yes,Yes,75,5,TCS;Infosys,NA,NAAC A,6000,Regular,CS;AI,Growing university
+70,St Xavier's College,Mumbai,Maharashtra,Mumbai,Private,Arts;Commerce,60,65,0,None,20000,80000,800000,Yes,No,85,5,Deloitte;KPMG,NA,NAAC A++,2000,Regular,BA;BCom,Top college in Mumbai
+71,Mithibai College,Mumbai,Maharashtra,Mumbai,Private,Commerce;Arts,60,65,0,None,20000,80000,800000,Yes,No,80,5,KPMG;EY,NA,NAAC A,3000,Regular,BCom;BA,Popular commerce college
+72,Loyola College,Chennai,Tamil Nadu,Chennai,Private,Arts;Science,60,65,0,None,30000,100000,800000,Yes,Yes,85,6,Infosys;TCS,NA,NAAC A++,4000,Regular,BSc;BA,Top college in Chennai
+73,Madras Christian College,Chennai,Tamil Nadu,Chennai,Private,Arts;Science,60,65,0,None,30000,90000,800000,Yes,Yes,80,5,TCS;Infosys,NA,NAAC A++,3500,Regular,BSc;BA,Heritage institution
+74,St Xavier's College,Kolkata,West Bengal,Kolkata,Private,Arts;Commerce,60,65,0,None,20000,70000,800000,Yes,No,82,5,Deloitte;EY,NA,NAAC A++,3000,Regular,BCom;BA,Top Kolkata college
+75,Presidency University,Kolkata,West Bengal,Kolkata,Government,Arts;Science,65,70,0,None,10000,50000,800000,Yes,Yes,85,6,Research;Academia,NA,NAAC A++,2000,Regular,BA;BSc,Highly reputed university
+76,Delhi Institute of Management,New Delhi,Delhi,Delhi,Private,MBA;BBA,50,55,0,None,90000,200000,800000,Yes,No,70,4,TCS;Wipro,NA,NAAC B+,1500,Regular,MBA;BBA,Budget-friendly management institute
+77,Jagannath University,Bahadurgarh,Haryana,Bahadurgarh,Private,Engineering;MBA;Law,50,55,0,None,80000,180000,800000,Yes,Yes,65,4,Local;SMEs,NA,NAAC B,3000,Regular,Engineering;Law,Affordable private university
+78,Noida Institute of Engineering & Technology MBA,Greater Noida,Uttar Pradesh,Greater Noida,Private,MBA,50,55,0,None,90000,180000,800000,Yes,Yes,70,4,TCS;Infosys,NA,NAAC A,2000,Regular,MBA,Known for management programs
+79,IILM University,Greater Noida,Uttar Pradesh,Greater Noida,Private,MBA;BBA,55,60,0,None,150000,300000,0,Yes,Yes,75,5,Deloitte;EY,NA,NAAC A,3000,Regular,Business;Management,Industry-oriented courses
+80,Jaipuria Institute of Management,Noida,Uttar Pradesh,Noida,Private,MBA,55,60,0,None,200000,400000,0,Yes,Yes,85,7,Deloitte;KPMG,NA,NAAC A,2500,Regular,MBA,Well-known private B-school
+81,Jaypee Institute (Non-JEE seats),Noida,Uttar Pradesh,Noida,Private,Engineering,60,65,0,None,200000,350000,0,Yes,Yes,80,7,Infosys;TCS,NA,NAAC A,3000,Regular,CS;IT,Direct admission seats available
+82,SGT University,Gurgaon,Haryana,Gurgaon,Private,Engineering;Medical;MBA,50,55,0,None,120000,300000,800000,Yes,Yes,70,5,TCS;Fortis,NA,NAAC A,6000,Regular,Engineering;Medical,Multi-disciplinary university
+83,World University of Design,Sonepat,Haryana,Sonepat,Private,Design;Architecture,50,55,0,None,200000,400000,0,Yes,Yes,75,6,Design Firms,NA,NAAC A,1500,Regular,Design;UX,Specialized design university
+84,Rishihood University,Sonepat,Haryana,Sonepat,Private,Management;Entrepreneurship,55,60,0,None,200000,350000,0,Yes,Yes,80,7,Startups;VCs,NA,NAAC A,1000,Regular,Entrepreneurship,Focus on startups
+85,Echelon Institute of Technology,Faridabad,Haryana,Faridabad,Private,Engineering,50,55,0,None,80000,150000,800000,Yes,Yes,65,4,TCS;Wipro,NA,NAAC B+,2500,Regular,CS;Mechanical,Affordable engineering college
+86,Aravali College of Engineering,Faridabad,Haryana,Faridabad,Private,Engineering,50,55,0,None,70000,140000,800000,Yes,Yes,60,3,Local;SMEs,NA,NAAC B,2000,Regular,Engineering,Budget college option
+87,Mount Carmel College,Bangalore,Karnataka,Bangalore,Private,Arts;Commerce,60,65,0,None,30000,120000,800000,Yes,Yes,85,5,Deloitte;EY,NA,NAAC A+,3000,Regular,BCom;BA,Top women's college
+88,Kristu Jayanti College,Bangalore,Karnataka,Bangalore,Private,Commerce;BCA,55,60,0,None,50000,150000,800000,Yes,Yes,80,5,Infosys;TCS,NA,NAAC A++,4000,Regular,BCA;BCom,Well-known college
+89,HR College of Commerce,Mumbai,Maharashtra,Mumbai,Private,Commerce,60,65,0,None,20000,80000,800000,Yes,No,85,6,KPMG;EY,NA,NAAC A+,2500,Regular,BCom,Top commerce college
+90,KC College,Mumbai,Maharashtra,Mumbai,Private,Arts;Commerce,55,60,0,None,20000,70000,800000,Yes,No,80,5,Deloitte;EY,NA,NAAC A,3000,Regular,BCom;BA,Well-known Mumbai college
+91,Ethiraj College,Chennai,Tamil Nadu,Chennai,Private,Arts;Commerce,55,60,0,None,30000,100000,800000,Yes,Yes,80,5,Infosys;TCS,NA,NAAC A+,2500,Regular,BCom;BA,Popular women's college
+92,Womens Christian College,Chennai,Tamil Nadu,Chennai,Private,Arts;Science,55,60,0,None,30000,100000,800000,Yes,Yes,82,5,Infosys;Wipro,NA,NAAC A+,2000,Regular,BSc;BA,Top women's college
+93,St Joseph’s College,Bangalore,Karnataka,Bangalore,Private,Arts;Science,60,65,0,None,40000,120000,800000,Yes,Yes,85,6,Infosys;Wipro,NA,NAAC A++,3500,Regular,BSc;BA,Prestigious institution
+94,Fergusson College,Pune,Maharashtra,Pune,Private,Arts;Science,60,65,0,None,20000,80000,800000,Yes,Yes,85,6,TCS;Infosys,NA,NAAC A++,3000,Regular,BSc;BA,Top Pune college
+95,St Xavier's College,Ahmedabad,Gujarat,Ahmedabad,Private,Arts;Commerce,55,60,0,None,20000,70000,800000,Yes,Yes,80,5,Deloitte;EY,NA,NAAC A++,2500,Regular,BCom;BA,Top Gujarat college
+96,HL College of Commerce,Ahmedabad,Gujarat,Ahmedabad,Private,Commerce,60,65,0,None,20000,60000,800000,Yes,No,80,5,KPMG;EY,NA,NAAC A+,2000,Regular,BCom,Known commerce college
+97,St Xavier's College,Jaipur,Rajasthan,Jaipur,Private,Arts;Commerce,55,60,0,None,20000,70000,800000,Yes,Yes,78,5,Deloitte;EY,NA,NAAC A,2000,Regular,BCom;BA,Popular Jaipur college
+98,JECRC University,Jaipur,Rajasthan,Jaipur,Private,Engineering;MBA,55,60,0,None,120000,250000,800000,Yes,Yes,75,5,TCS;Infosys,NA,NAAC A,5000,Regular,Engineering;MBA,Growing university
+99,Indraprastha College for Women,New Delhi,Delhi,Delhi,Government,Arts;Commerce,60,65,0,None,15000,50000,800000,Yes,No,85,5,Deloitte;EY,NA,NAAC A++,1500,Regular,BA;BCom,Top DU college
+100,Daulat Ram College,New Delhi,Delhi,Delhi,Government,Arts;Commerce,60,65,0,None,15000,50000,800000,Yes,No,80,5,KPMG;EY,NA,NAAC A+,1500,Regular,BA;BCom,Reputed DU college
