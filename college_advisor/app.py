@@ -167,14 +167,14 @@ with st.sidebar:
 
     st.divider()
 
-    # Matched Colleges Quick View
-    if st.session_state.matched_colleges:
-        st.markdown("### 🏛️ Matched Colleges")
-        matched = st.session_state.matched_colleges
-        if isinstance(matched, list):
-            for i, col in enumerate(matched[:5], 1):
-                st.markdown(f"**{i}.** {col.get('college_name', 'N/A')}")
-                st.caption(f"📍 {col.get('city', '')}, {col.get('state', '')}")
+    # # Matched Colleges Quick View
+    # if st.session_state.matched_colleges:
+    #     st.markdown("### 🏛️ Matched Colleges")
+    #     matched = st.session_state.matched_colleges
+    #     if isinstance(matched, list):
+    #         for i, col in enumerate(matched[:5], 1):
+    #             st.markdown(f"**{i}.** {col.get('college_name', 'N/A')}")
+    #             st.caption(f"📍 {col.get('city', '')}, {col.get('state', '')}")
 
     st.divider()
 
